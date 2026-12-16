@@ -14,6 +14,10 @@
 /* *{
     border: 1px solid black;
 } */
+ .color{
+    color: var(--btn);
+    font-size: var(--font-2);
+ }
 nav.navbar{
     border-bottom:1px solid black ;
        position: sticky;

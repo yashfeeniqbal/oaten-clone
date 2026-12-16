@@ -11,7 +11,7 @@
    }
    .berry {
    
-    animation: floating 5s ease-in-out infinite;
+    animation: floating 10s ease-in-out infinite;
     width: 80px;
   
 }
@@ -19,21 +19,22 @@
 /* Different strawberry positions */
 
 .berry1 {
-    top: 30%;
+    top: 50%;
     left: 20%;
     transform: rotate(-20deg);
        filter: blur(0px);
        width: 3rem;
-       z-index: 4;
+       z-index: 2;
 }
 
 .berry2 {
-    top: 25%;
+    top: 50%;
     right: 15%;
     width:4rem;
     animation-delay: 1s;
-    z-index: 3;
+    z-index: 2;
       filter: blur(0px);
+      /* background-color: plum; */
    
 
 }
@@ -56,6 +57,7 @@
     animation-delay: 0.5s;
     z-index: 4;
       filter: blur(0px);
+       /* background-color: plum; */
 }
 
 .berry5 {
@@ -65,20 +67,22 @@
     animation-delay: 0.5s;
     z-index: 4;
       filter: blur(0px);
+       /* background-color: plum; */
 }
 .berry7{
     
-    top: 25%;
-    left: 15%;
+    top: 50%;
+    left: 3%;
     width: 3rem;
     animation-delay: 2s;
     z-index: 4;
       filter: blur(0px);
+       /* background-color: plum; */
 }
 .berry8{
 
-    top: 28%;
-    right: 5%;
+    top: 58%;
+    right: 15%;
     width: 3rem;
     animation-delay: 2s;
     z-index: 4;
@@ -87,20 +91,20 @@
 }
 
 }
-@media screen and(max-width:786px) {
+@media screen and (min-width:425px) and (max-width:786px) {
    .width{
       width: 12rem;
-       left: 20%;
-    top:5rem;
+       left: 30%;
+    top:8rem;
    }
    .hero h1{
-      font-size: 2rem;
+      font-size: 4rem;
          letter-spacing: 0;
-          line-height: 2rem;
+          line-height: 3.5rem;
    }
    .berry {
    
-    animation: floating 5s ease-in-out infinite;
+    animation: floating 7s ease-in-out infinite;
     width: 80px;
   
 }
@@ -108,28 +112,29 @@
 /* Different strawberry positions */
 
 .berry1 {
-    top: 30%;
-    left: 20%;
+    top:70%;
+    left: 60%;
     transform: rotate(-20deg);
        filter: blur(0px);
-       width: 3rem;
-       z-index: 4;
+       width: 4rem;
+       z-index: 1;
 }
 
 .berry2 {
-    top: 25%;
-    right: 15%;
+    top: 51%;
+    right: 28%;
     width:4rem;
     animation-delay: 1s;
-    z-index: 3;
+    z-index: 0;
       filter: blur(0px);
-   
+      transform: rotate(20deg);
+   /* background-color: plum; */
 
 }
 
 .berry3 {
-    bottom: 40%;
-    left: 10%;
+    bottom: 30%;
+    left: 25%;
     width: 3rem;
     animation-delay: 2s;
     z-index: 4;
@@ -139,47 +144,52 @@
 }
 
 .berry4 {
-    bottom: 15%;
-    right: 10%;
+    bottom: 10%;
+    right: 25%;
     width: 3rem;
     animation-delay: 0.5s;
-    z-index: 4;
+    z-index: 1;
       filter: blur(0px);
+      /* background-color: plum; */
 }
 
 .berry5 {
-    bottom: 25%;
-    left: 3%;
+    bottom: 5%;
+    left: 25%;
     width: 3rem;
     animation-delay: 0.5s;
-    z-index: 4;
+    z-index: 1;
       filter: blur(0px);
+        /* background-color: plum; */
 }
 .berry7{
     
-    top: 25%;
-    left: 15%;
-    width: 3rem;
+    top: 50%;
+    left: 30%;
+    width: 4rem;
     animation-delay: 2s;
     z-index: 4;
       filter: blur(0px);
+      /* background-color: plum; */
+      
 }
 .berry8{
 
-    top: 28%;
-    right: 5%;
-    width: 3rem;
+    top: 58%;
+    right: 20%;
+    width: 4rem;
     animation-delay: 2s;
     z-index: 4;
        filter: blur(0px);
+       /* background-color: plum; */
+     
 
 }
 
 
 }
 
-
-@media screen and (max-width:991px){
+@media screen and (min-width:788px) and (max-width:991px){
  .box{
     width: 100%;
  }
@@ -187,4 +197,100 @@
     width: 90%; 
     margin: 0px auto;
  }
+ .width{
+    width: 18rem;
+    left: 30%;
+    top:3rem;
+    filter: drop-shadow(0 12px 15px
+    rgba(80, 30, 50, 0.15));
 }
+
+.hero h1{
+    font-size: 6rem;
+    /* font-size: clamp(3rem, 4vh, 10rem); */
+    /* letter-spacing: 0.10rem; */
+    line-height: 7rem;
+    
+}
+
+
+
+       .berry {
+    position: absolute;
+    width: 80px;
+    animation: floating 4s ease-in-out infinite;
+}
+
+/* Different strawberry positions */
+
+.berry1 {
+    top: 30%;
+    left: 20%;
+    transform: rotate(-20deg);
+       filter: blur(1.5px);
+}
+
+.berry2 {
+    top: 18%;
+    right: 30%;
+    width: 100px;
+    animation-delay: 1s;
+    z-index: 3;
+      filter: blur(1px);
+   
+
+}
+
+.berry3 {
+    bottom: 15%;
+    left: 25%;
+    width: 5rem;
+    animation-delay: 2s;
+    z-index: 4;
+       filter: blur(1px);
+          /* background-color: plum; */
+       transform: rotate(-60deg);
+}
+
+.berry4 {
+    bottom: 5%;
+    right:15%;
+    width: 130px;
+    animation-delay: 0.5s;
+    z-index: 4;
+      filter: blur(4px);
+      /* background-color: plum; */
+}
+
+.berry5 {
+    bottom: 20%;
+    left: 5%;
+    width: 130px;
+    animation-delay: 0.5s;
+    z-index: 4;
+      filter: blur(4px);
+}
+.berry7{
+    
+    top: 20%;
+    left: 15%;
+    width: 5rem;
+    animation-delay: 2s;
+    z-index: 4;
+      filter: blur(1px);
+}
+.berry8{
+
+    top: 28%;
+    right: 15%;
+    width: 5rem;
+    animation-delay: 2s;
+    z-index: 1;
+       filter: blur(0.50px);
+       /* background-color: plum; */
+
+}
+
+
+}
+
