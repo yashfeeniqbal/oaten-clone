@@ -1,0 +1,210 @@
+@font-face {
+    font-family:head ;
+    src: url(assets/PassionOne-Bold.ttf);
+}
+
+:root{
+    --main:#c95ca3;
+    --font:head;
+    --btn:#5c1f47;
+    --white:#ffff;
+    --font-2:sans-serif;
+    --hero-text:hero;
+}
+/* *{
+    border: 1px solid black;
+} */
+nav.navbar{
+    border-bottom:1px solid black ;
+       position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--white);
+    margin-top: -10px;
+
+}
+.navbar-brand{
+    color: var(--main);
+    font-family: var(--font);
+    font-size: 3rem;
+  
+}
+.top{
+    margin-top:10px ;
+}
+.navbar-brand:hover{
+    text-decoration: none;
+    color: var(--main);
+}
+.btn-1{
+    background-color: var(--btn);
+    color: var(--white);
+       transition: background-color ease 0.3s  ;
+}
+.nav-item a{
+    color: var(--btn);
+    font-family: var(--font-2);
+    position: relative;
+    text-decoration: none;
+}
+
+.nav-item a::after{
+    content: "";
+     position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--btn);
+    bottom: 0;
+    left: 0;
+    transition: 0.4s;
+  
+}
+.nav-item a:hover::after {
+    width: 100%;
+}
+.btn:hover{
+    background-color: var(--main);
+    color: var(--white);
+}
+.btn i{
+    overflow: hidden;
+}
+.line{
+    color: var(--btn);
+}
+.btn-1 i svg{
+transition: transform 1s ease-in-out;
+}
+.btn-1:hover i svg{
+    animation: icon 0.5s ease-in-out;
+}
+.box h5{
+color: var(--btn);
+}
+
+/* hero-section */
+.width{
+    width: 18rem;
+    left: 40%;
+    top:3rem;
+    filter: drop-shadow(0 12px 15px
+    rgba(80, 30, 50, 0.15));
+}
+.width>img{
+     filter: drop-shadow(0px 10px 12px rgba(80, 30, 50, 0.18));
+}
+.hero h1{
+    font-size: 10rem;
+    /* font-size: clamp(3rem, 4vh, 10rem); */
+    font-family: var(--head);
+    color: var(--main);
+    letter-spacing: 0.30rem;
+    line-height: 9rem;
+    font-weight: 900;
+   opacity: 0.15;
+}
+#main{
+    opacity: 1;
+}
+.berry {
+    position: absolute;
+    width: 80px;
+    animation: floating 4s ease-in-out infinite;
+}
+
+/* Different strawberry positions */
+
+.berry1 {
+    top: 30%;
+    left: 20%;
+    transform: rotate(-20deg);
+       filter: blur(1.5px);
+}
+
+.berry2 {
+    top: 20%;
+    right: 15%;
+    width: 100px;
+    animation-delay: 1s;
+    z-index: 3;
+      filter: blur(1px);
+   
+
+}
+
+.berry3 {
+    bottom: 15%;
+    left: 25%;
+    width: 5rem;
+    animation-delay: 2s;
+    z-index: 4;
+       filter: blur(1px);
+          /* background-color: plum; */
+       transform: rotate(-60deg);
+}
+
+.berry4 {
+    bottom: 5%;
+    right: 5%;
+    width: 130px;
+    animation-delay: 0.5s;
+    z-index: 4;
+      filter: blur(4px);
+}
+
+.berry5 {
+    bottom: 20%;
+    left: 5%;
+    width: 130px;
+    animation-delay: 0.5s;
+    z-index: 4;
+      filter: blur(4px);
+}
+.berry7{
+    
+    top: 20%;
+    left: 15%;
+    width: 5rem;
+    animation-delay: 2s;
+    z-index: 4;
+      filter: blur(1px);
+}
+.berry8{
+
+    top: 28%;
+    right: 5%;
+    width: 5rem;
+    animation-delay: 2s;
+    z-index: 4;
+       filter: blur(0.50px);
+
+}
+
+
+/* Floating animation */
+
+@keyframes floating {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 10px -25px;
+    }
+}
+
+/* btn key frame */
+@keyframes icon{
+    0%{
+        transform: translate(0, 0);
+    }
+    25%{
+        transform: translate(120%, -120%);
+    }
+    50%{
+        transform: translate(-120%, 120%);
+    }
+    100%{
+        transform: translate(0, 0);
+    }
+}

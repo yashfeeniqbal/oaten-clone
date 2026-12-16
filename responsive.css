@@ -1,0 +1,190 @@
+@media screen and (max-width:426px){
+   .width{
+      width: 12rem;
+       left: 20%;
+    top:5rem;
+   }
+   .hero h1{
+      font-size: 2.4rem;
+         letter-spacing: 0;
+          line-height: 2rem;
+   }
+   .berry {
+   
+    animation: floating 5s ease-in-out infinite;
+    width: 80px;
+  
+}
+
+/* Different strawberry positions */
+
+.berry1 {
+    top: 30%;
+    left: 20%;
+    transform: rotate(-20deg);
+       filter: blur(0px);
+       width: 3rem;
+       z-index: 4;
+}
+
+.berry2 {
+    top: 25%;
+    right: 15%;
+    width:4rem;
+    animation-delay: 1s;
+    z-index: 3;
+      filter: blur(0px);
+   
+
+}
+
+.berry3 {
+    bottom: 40%;
+    left: 10%;
+    width: 3rem;
+    animation-delay: 2s;
+    z-index: 4;
+       filter: blur(0px);
+          /* background-color: plum; */
+       transform: rotate(-60deg);
+}
+
+.berry4 {
+    bottom: 15%;
+    right: 10%;
+    width: 3rem;
+    animation-delay: 0.5s;
+    z-index: 4;
+      filter: blur(0px);
+}
+
+.berry5 {
+    bottom: 25%;
+    left: 3%;
+    width: 3rem;
+    animation-delay: 0.5s;
+    z-index: 4;
+      filter: blur(0px);
+}
+.berry7{
+    
+    top: 25%;
+    left: 15%;
+    width: 3rem;
+    animation-delay: 2s;
+    z-index: 4;
+      filter: blur(0px);
+}
+.berry8{
+
+    top: 28%;
+    right: 5%;
+    width: 3rem;
+    animation-delay: 2s;
+    z-index: 4;
+       filter: blur(0px);
+
+}
+
+}
+@media screen and(max-width:786px) {
+   .width{
+      width: 12rem;
+       left: 20%;
+    top:5rem;
+   }
+   .hero h1{
+      font-size: 2rem;
+         letter-spacing: 0;
+          line-height: 2rem;
+   }
+   .berry {
+   
+    animation: floating 5s ease-in-out infinite;
+    width: 80px;
+  
+}
+
+/* Different strawberry positions */
+
+.berry1 {
+    top: 30%;
+    left: 20%;
+    transform: rotate(-20deg);
+       filter: blur(0px);
+       width: 3rem;
+       z-index: 4;
+}
+
+.berry2 {
+    top: 25%;
+    right: 15%;
+    width:4rem;
+    animation-delay: 1s;
+    z-index: 3;
+      filter: blur(0px);
+   
+
+}
+
+.berry3 {
+    bottom: 40%;
+    left: 10%;
+    width: 3rem;
+    animation-delay: 2s;
+    z-index: 4;
+       filter: blur(0px);
+          /* background-color: plum; */
+       transform: rotate(-60deg);
+}
+
+.berry4 {
+    bottom: 15%;
+    right: 10%;
+    width: 3rem;
+    animation-delay: 0.5s;
+    z-index: 4;
+      filter: blur(0px);
+}
+
+.berry5 {
+    bottom: 25%;
+    left: 3%;
+    width: 3rem;
+    animation-delay: 0.5s;
+    z-index: 4;
+      filter: blur(0px);
+}
+.berry7{
+    
+    top: 25%;
+    left: 15%;
+    width: 3rem;
+    animation-delay: 2s;
+    z-index: 4;
+      filter: blur(0px);
+}
+.berry8{
+
+    top: 28%;
+    right: 5%;
+    width: 3rem;
+    animation-delay: 2s;
+    z-index: 4;
+       filter: blur(0px);
+
+}
+
+
+}
+
+
+@media screen and (max-width:991px){
+ .box{
+    width: 100%;
+ }
+ .btn-1{
+    width: 90%; 
+    margin: 0px auto;
+ }
+}
