@@ -16,8 +16,12 @@
 } */
  .color{
     color: var(--btn);
-    font-size: var(--font-2);
+   
  }
+ .main-color{
+    color: var(--main);
+ }
+
 nav.navbar{
     border-bottom:1px solid black ;
        position: sticky;
@@ -106,6 +110,10 @@ color: var(--btn);
     line-height: 9rem;
     font-weight: 900;
    opacity: 0.15;
+}
+.box-2 h3{
+    color: var(--btn);
+    font-weight: 600;
 }
 #main{
     opacity: 1;
@@ -211,4 +219,95 @@ color: var(--btn);
     100%{
         transform: translate(0, 0);
     }
+ 
 }
+/* section-2 */
+   .oats{
+        margin-top: 15%;
+    }
+    .oats h1{
+        color: var(--main);
+        font-size: 5.1rem;
+        font-family: var(--head);
+        font-weight: 900;
+    }
+    .oats p{
+    color: var(--btn);
+    font-family: var(--font-2);    
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: left;
+    width: 55%;
+    
+    /* background-color: red; */
+    }
+    .box-3{
+        position: absolute;
+        top: -20%;
+        right: -10%;
+        transition: transform 0.1s ease-in-out;
+        cursor: pointer;
+       
+    }
+    .image{
+        width: 80%;
+    }
+    .box-3:hover{
+    transform: translateY(-8px);
+    }
+    /* section-3 */
+    .grid{
+        margin-top: 20%;
+    }
+    .grid h1{
+        font-size: 5rem;
+        margin-bottom: -5%;
+    }
+    .image-2{
+        background-color: var(--main);
+        width: 70%;
+          height: 60vh;
+             display: flex ;
+            justify-content: center;
+            align-items: center;
+    }
+    .image-3{
+        background-color: #e3f572;
+          width: 70%;
+            height: 60vh;
+            display: flex ;
+            justify-content: center;
+            align-items: center;
+    }
+    .image-4{
+        background-color: var(--btn);
+          width: 75%;
+          height: 60vh;
+             display: flex ;
+            justify-content: center;
+            align-items: center;
+    }
+    .img-set{
+        width: 50%;
+        height: 70%;
+        margin: 0px auto;
+    }
+    .img-set-2{
+           width: 75%;
+        height: 70%;
+    }
+    .grid h2{
+        font-size: 2.6em;
+        line-height: 1;
+    }
+    .grid p{
+        font-size: 1.3rem;
+        font-weight: 700;
+        line-height: 1.2;
+    }
+    .grid-set>div{
+        width: 100%;
+        /* background-color: red; */
+    }
+    
