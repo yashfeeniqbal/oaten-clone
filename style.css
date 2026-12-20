@@ -44,7 +44,7 @@ nav.navbar{
     text-decoration: none;
     color: var(--main);
 }
-.btn-1{
+.btn-1 ,.btn-2{
     background-color: var(--btn);
     color: var(--white);
        transition: background-color ease 0.3s  ;
@@ -80,12 +80,23 @@ nav.navbar{
 .line{
     color: var(--btn);
 }
+
 .btn-1 i svg{
 transition: transform 1s ease-in-out;
 }
+
 .btn-1:hover i svg{
     animation: icon 0.5s ease-in-out;
 }
+
+.btn-2 i svg{
+transition: transform 1s ease-in-out;
+}
+
+.btn-2:hover i svg{
+    animation: icon 0.5s ease-in-out;
+}
+
 .box h5{
 color: var(--btn);
 }
@@ -113,7 +124,8 @@ color: var(--btn);
 }
 .box-2 h3{
     color: var(--btn);
-    font-weight: 600;
+    font-weight: 700;
+    /* background-color: red; */
 }
 #main{
     opacity: 1;
@@ -191,6 +203,9 @@ color: var(--btn);
        filter: blur(0.50px);
 
 }
+.box-2{
+    width: 20%;
+}
 
 
 /* Floating animation */
@@ -230,6 +245,7 @@ color: var(--btn);
         font-size: 5.1rem;
         font-family: var(--head);
         font-weight: 900;
+        width: 60%;
     }
     .oats p{
     color: var(--btn);
@@ -262,7 +278,7 @@ color: var(--btn);
     }
     .grid h1{
         font-size: 5rem;
-        margin-bottom: -5%;
+       
     }
     .image-2{
         background-color: var(--main);
@@ -310,4 +326,70 @@ color: var(--btn);
         width: 100%;
         /* background-color: red; */
     }
+
+    /* section 4 */
+    .ice-cream h1{
+        font-size: 4rem;
+        color: var(--main);
+        font-weight: 900;
+        font-family: var(--head);
+        line-height: 1;
+        width: 80%;
+        margin-top: 10%;
+    }
+
+/* .img-set-3{
+    background-color: red;
+} */
+.ice-cream{
+    margin-top: 10%;
+}
+    .ice-cream p{
+   color: var(--btn);
+        font-family: var(--font-2);
+        width: 80%;
+        font-size: 1.4rem;
+        line-height: 1;
+        font-weight: 600;
+        margin-top: 10px;
+        margin-bottom: 4%;
+    }
+    .ice-cream h3{
+     font-size: 2.5rem;
+        color: var(--main);
+        font-weight: 900;
+        font-family: var(--head);
+        line-height: 1;
+        margin-top: 4%;
+    }
+     .para{
+        color: var(--btn);
+        font-family: var(--font-2);
+        width: 60%;
+        font-size: 1.3rem;
+        line-height: 1;
+        font-weight: 600;
+        margin-top: 2rem;
+    }
+    .icon{
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        top: 10%;
+    }
+    .badge-1{
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--btn);
+    }
+   .ice-cream .side-1 {
+    position: sticky;
+    top: 100px;
+    align-self: flex-start;
+    height: fit-content;
+}
+
+.ice-cream .side-2 {
+    position: relative;
+}
     
