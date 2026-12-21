@@ -382,14 +382,48 @@ color: var(--btn);
         font-weight: 700;
         color: var(--btn);
     }
-   .ice-cream .side-1 {
+    .side-1 {
     position: sticky;
     top: 100px;
     align-self: flex-start;
     height: fit-content;
 }
-
-.ice-cream .side-2 {
+ .side-2 {
     position: relative;
 }
-    
+/* section-4 */
+.set-4{
+   display: flex;
+   flex-direction: column;
+   background-color: var(--main);
+   
+
+}
+.set-4 img{
+    width: 50%;
+}
+
+.review img {
+    object-fit: cover;
+}
+
+.back h2{
+    font-family: var(--head);
+    color: white;
+    font-size: 3rem;
+    width: 80%;
+    font-weight: 900;
+}
+.icon-2 i{
+    color: rgb(235, 235, 53);
+    margin-left: 10px;
+    font-size: 1.3rem;
+    margin-bottom: 5%;
+}
+.back p{
+    color: white;
+    font-family: var(--font-2);
+    font-size: 1.4rem;
+}
+
+  
