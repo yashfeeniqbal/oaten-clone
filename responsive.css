@@ -182,6 +182,59 @@ font-size: 1rem;
     .ice-cream{
     margin-top: 25%;
 }
+/* section 5 */
+.back{
+    margin-top: 10%;
+    height: 40vh;
+}
+.back h2{
+    font-size: 2rem;
+    width: 95%;
+    margin-top: 5%;
+}
+.back p{
+    font-size: 1.2rem;
+    margin-top: 3%;
+}
+.review{
+    margin-top: 15%;
+}
+.review h1{
+    font-size: 2rem;
+    margin-bottom: 10%;
+}
+/* section 6 */
+.question{
+        margin-top: 15%;
+    }
+    .left{
+        margin: 0px auto;
+        width: 80%;
+        margin: 0px auto;
+    }
+    .left h2{
+        font-size: 2.6rem;
+      width: 100%;
+    }
+    .left p{
+        font-size: 0.90rem;
+        width: 100%;
+    }
+    .box-4{
+        width: 45%;
+        margin: 0px auto;
+padding-bottom: 2rem;
+    }
+    .right p{
+font-size: 0.90rem;
+}
+.right h2>button{
+font-size: 1.3rem;
+}
+.accordion-item{
+    padding: 0.80rem 0px;
+}
+
     
 
 }
@@ -370,6 +423,57 @@ font-size: 1rem;
     }
     .ice-cream{
     margin-top: 25%;
+}
+
+/* section 5 */
+.back{
+    margin-top: 10%;
+    height: 40vh;
+}
+.back h2{
+    font-size: 2.2rem;
+    width: 95%;
+    margin-top: 5%;
+}
+.back p{
+    font-size: 1.2rem;
+    margin-top: 3%;
+}
+.review{
+    margin-top: 15%;
+}
+.review h1{
+    font-size: 2.7rem;
+    margin-bottom: 10%;
+}
+/* section 6 */
+.question{
+        margin-top: 15%;
+    }
+
+    .left h2{
+        font-size: 4rem;
+      width: 100%;
+      text-align: center;
+    }
+    .left p{
+        font-size: 1.3rem;
+        width: 100%;
+        text-align: center;
+    }
+    .box-4{
+        width: 40%;
+        margin: 0px auto;
+padding-bottom: 3rem;
+    }
+    .right p{
+font-size: 1rem;
+}
+.right h2>button{
+font-size: 1.5rem;
+}
+.accordion-item{
+    padding: 0.90rem 0px;
 }
 }
 @media screen and (min-width:450px) and (max-width:786px){
@@ -567,7 +671,19 @@ font-size: 1.2rem;
     .ice-cream{
     margin-top: 25%;
 }
-   
+
+/* section 5 */
+.back h2{
+    font-size: 2.5rem;
+    width: 80%;
+}
+.back{
+    margin: 0px auto;
+    /* background-color: aqua; */
+    width: 90%;
+    margin-top: 5%;
+    height: 50vh;
+}
 
   
 }
@@ -753,6 +869,58 @@ font-size: 1.2rem;
     .side-2{
         position: static;
     }
+    /* section 5 */
+    .back{
+        margin: 0px;
+        margin-top:10% ;
+        width: 100%;
+        height: 50vh;
+    }
+    .back h2{
+        width: 80%;
+        font-size: 2.5rem;
+        margin-top: 3%;
+        
+    }
+    .back p{
+        font-size: 1.2rem;
+    }
+    .review{
+    margin-top: 10%;
+}
+.review h1{
+    font-size: 3.5rem;
+    margin-bottom: 10%;
+}
+    /* sectionn 6 */
+    .question{
+        margin-top: 15%;
+    }
+
+    .left h2{
+        font-size: 3rem;
+      width: 90%;
+      text-align: left;
+    }
+    .left p{
+        font-size: 1.1rem;
+        width: 90%;
+        text-align: left;
+    }
+    .box-4{
+        width: 50%;
+        /* margin: 0px auto; */
+padding-bottom: 3rem;
+    }
+    .right p{
+font-size: 1rem;
+}
+.right h2>button{
+font-size: 1.4rem;
+}
+.accordion-item{
+    padding: 1rem 0px;
+}
 
 }
 
@@ -809,5 +977,39 @@ width: 45%;
   .ice-cream h1{
     font-size: 2.7rem;
   }
+  /* section 5 */
+.back h2{
+    font-size: 2.5rem;
+    margin-top: 5%;
+}
+/* sectionn 6 */
+    .question{
+        margin-top: 15%;
+    }
+
+    .left h2{
+        font-size: 3.5rem;
+      width: 90%;
+      text-align: left;
+    }
+    .left p{
+        font-size: 1.1rem;
+        width: 90%;
+        text-align: left;
+    }
+    .box-4{
+        width: 50%;
+        /* margin: 0px auto; */
+padding-bottom: 3rem;
+    }
+    .right p{
+font-size: 1rem;
+}
+.right h2>button{
+font-size: 1.5rem;
+}
+.accordion-item{
+    padding: 1rem 0px;
+}
 }
 

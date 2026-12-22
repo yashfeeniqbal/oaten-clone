@@ -264,6 +264,7 @@ color: var(--btn);
         right: -10%;
         transition: transform 0.1s ease-in-out;
         cursor: pointer;
+        width: 18%;
        
     }
     .image{
@@ -393,8 +394,6 @@ color: var(--btn);
 }
 /* section-4 */
 .set-4{
-   display: flex;
-   flex-direction: column;
    background-color: var(--main);
    
 
@@ -405,6 +404,14 @@ color: var(--btn);
 
 .review img {
     object-fit: cover;
+}
+.review h1{
+    text-align: center;
+    color: var(--main);
+    font-family: var(--head);
+    font-weight: 900;
+    margin-bottom: 5%;
+    font-size: 5rem;
 }
 
 .back h2{
@@ -425,5 +432,94 @@ color: var(--btn);
     font-family: var(--font-2);
     font-size: 1.4rem;
 }
+#carouselExample .carousel-item {
+    position: relative;
+}
 
+#carouselExample .carousel-item .back {
+    position: relative;
+}
+.review{
+    margin-top: 10%;
+}
+
+/* section 6 */
+.box-4{
+        transition: transform 0.1s ease-in-out;
+        cursor: pointer;
+        width: 25%;
+}
+ .box-4:hover{
+    transform: translateY(-8px);
+    }
+    .question{
+        margin-top: 10%;
+    }
+    .left{
+        margin: 0px auto;
+        width: 90%;
+    }
+    .left h2{
+        font-family: var(--head);
+        color: var(--main);
+        font-weight: 900;
+        font-size: 4rem;
+        width: 80%;
+    }
+    .left p{
+        font-family: var(--font-2);
+        color: var(--btn);
+        font-weight: 700;
+        width: 50%;
+        font-size: 1.2rem;
+    }
+.accordion-item,
+.accordion-button,
+.accordion-body {
+    background-color: transparent !important;
+    color: inherit;
+     border-radius: 0px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: transparent !important;
+    color: inherit;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+.accordion-item {
+    border: none;
+    border-top:1px solid black ;
+      border-bottom:1px solid black ;
+   
+}
+.right p{
+color: var(--btn);
+font-weight: 700;
+font-size: 1.2rem;
+}
+.right h2>button{
+color: var(--btn);
+font-weight: 700;
+font-size: 1.6rem;
+}
+.right h2>button:focus{
+    color: var(--btn);
+font-weight: 700;
+}
+.right h2>button:active{
+        color: var(--btn);
+font-weight: 700;
+}
+.accordion-item{
+    padding: 1rem 0px;
+}
+.accordion-button:not(.collapsed) {
+    color: var(btn) !important;
+    background-color: transparent !important;
+    box-shadow: none;
+}
   
