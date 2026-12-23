@@ -234,6 +234,45 @@ font-size: 1.3rem;
 .accordion-item{
     padding: 0.80rem 0px;
 }
+/* sectiion last */
+.last{
+    margin-top: 20%;
+}
+.last h1{
+    font-size: 2.4rem;
+    width: 100%;
+}
+.box-5{
+    width: 90%;
+    margin-top: -45%;
+}
+.box-5 li{
+font-size: 0.70rem;
+}
+.box-5 p{
+    font-size: 0.80rem;
+}
+.last img{
+    height: 50vh;
+    object-fit: cover;
+}
+
+/* footer */
+footer{
+    font-size: 1rem;
+    text-align: left;
+    padding-left:0px ;
+}
+footer h1{
+    font-size: 7rem;
+      margin-left: 0;
+}
+.end{
+    justify-content: space-evenly;
+    /* background:red; */
+    width: 130%;
+    font-size: 0.80rem;
+}
 
     
 
@@ -475,6 +514,47 @@ font-size: 1.5rem;
 .accordion-item{
     padding: 0.90rem 0px;
 }
+
+/* sectiion last */
+.last{
+    margin-top: 20%;
+}
+.last h1{
+    font-size: 2.8rem;
+    width: 80%;
+}
+.box-5{
+    width: 90%;
+    margin-top: -45%;
+}
+.box-5 li{
+font-size: 1rem;
+}
+.box-5 p{
+    font-size: 1rem;
+}
+.last img{
+    height: 50vh;
+    object-fit: cover;
+}
+/* footer */
+footer{
+    font-size: 1.2rem;
+    text-align: left;
+    padding-left:0px ;
+}
+footer h1{
+    font-size: 10rem;
+      margin-left: 0;
+}
+.end{
+    justify-content: space-between;
+    /* background:red; */
+    width: 115%;
+    font-size: 1rem;
+}
+
+
 }
 @media screen and (min-width:450px) and (max-width:786px){
 
@@ -509,6 +589,12 @@ font-size: 1.5rem;
     animation: floating 7s ease-in-out infinite;
     width: 80px;
   
+}
+footer h1{
+font-size: 12rem;
+}
+.end{
+width: 100%;
 }
 
 /* Different strawberry positions */
@@ -922,6 +1008,45 @@ font-size: 1.4rem;
     padding: 1rem 0px;
 }
 
+/* sectiion last */
+.last{
+    margin-top: 20%;
+}
+.last h1{
+    font-size: 4rem;
+    width: 80%;
+}
+.box-5{
+    width: 90%;
+    margin-top: -15%;
+}
+.box-5 li{
+font-size: 1rem;
+}
+.box-5 p{
+    font-size: 1rem;
+}
+.last img{
+    height: 50vh;
+    object-fit: cover;
+}
+/* footer */
+footer{
+    font-size: 1.2rem;
+    text-align: left;
+    padding-left:0px ;
+}
+footer h1{
+    font-size: 17rem;
+      margin-left: 0;
+}
+.end{
+    justify-content: space-between;
+    /* background:red; */
+    width: 105%;
+    font-size: 0.80rem;
+}
+
 }
 
 @media screen and (min-width:991px) and (max-width:1300px){
@@ -1010,6 +1135,46 @@ font-size: 1.5rem;
 }
 .accordion-item{
     padding: 1rem 0px;
+}
+
+/* sectiion last */
+.last{
+    margin-top: 20%;
+}
+.last h1{
+    font-size: 4rem;
+    width: 80%;
+}
+.box-5{
+    width: 50%;
+    margin-top: -25%;
+}
+.box-5 li{
+font-size: 1rem;
+}
+.box-5 p{
+    font-size: 1.1rem;
+}
+.last img{
+
+    object-fit: cover;
+}
+
+/* footer */
+footer{
+    font-size: 1.2rem;
+    text-align: left;
+    padding-left:0px ;
+}
+footer h1{
+    font-size: 23rem;
+      margin-left: 0;
+}
+.end{
+    justify-content: space-between;
+    /* background:red; */
+    width: 100%;
+    font-size: 1rem;
 }
 }
 
