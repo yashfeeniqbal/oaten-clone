@@ -5,6 +5,7 @@
  .btn-1{
     width: 90%; 
     margin: 0px auto;
+    text-align: center;
  }
   
    .width{
@@ -274,6 +275,39 @@ footer h1{
     font-size: 0.80rem;
 }
 
+
+/* flavour page */
+.flavour-1{
+    margin-top: 15%;
+}
+.flavour-1 h1{
+    font-size: 4rem;
+}
+.flavour-1 p{
+    font-size: 1rem;
+    margin-top: 5%;
+}
+/* bulk page */
+.box-7{
+    margin-top: 0px;
+    /* background-color: rebeccapurple; */
+}
+.main li{
+    font-size: 0.90rem;
+   
+}
+.main ul{
+ width: 100%;
+}
+.main h1{
+    font-size: 5rem;
+}
+.main p{
+    font-size: 1rem;
+}
+.main button{
+    width: 100%;
+}
     
 
 }
@@ -553,6 +587,42 @@ footer h1{
     width: 115%;
     font-size: 1rem;
 }
+/* flavour page */
+.flavour-1{
+    margin-top: 15%;
+}
+.flavour-1 h1{
+    font-size: 6rem;
+}
+.flavour-1 p{
+    font-size: 1.2rem;
+    margin-top: 5%;
+    width: 80%;
+}
+.box-6{
+    margin-top: -10%;
+}
+
+/* bulk page */
+.box-7{
+    margin-top: 0px;
+}
+.main li{
+    font-size: 1rem;
+   
+}
+.main ul{
+ width: 100%;
+}
+.main h1{
+    font-size: 5.5rem;
+}
+.main p{
+    font-size: 1rem;
+}
+.main button{
+    width: 100%;
+}
 
 
 }
@@ -565,6 +635,13 @@ footer h1{
     font-size: 1.2rem;
 
     }
+.flavour-1 h1{
+    font-size: 7rem;
+}
+.flavour-1 p{
+    font-size: 1.3rem;
+    width: 80%;
+}
     
 }
 @media screen and (min-width:576px) and (max-width:786px){
@@ -777,6 +854,11 @@ font-size: 1.2rem;
  .oats{
         margin-top: 50%;
     }
+    /* flavour page */
+
+.flavour-1 p{
+    font-size: 1.4rem;
+}
 }
 
 @media screen and (min-width:768px) and (max-width:991px){
@@ -1046,6 +1128,46 @@ footer h1{
     width: 105%;
     font-size: 0.80rem;
 }
+/* flavour page */
+    .flavour-1{
+    margin-top: 10%;
+}
+.flavour-1 h1{
+    font-size: 5rem;
+}
+.flavour-1 p{
+    font-size: 1rem;
+    margin-top: 15%;
+    width: 100%;
+}
+.box-6{
+    margin-top: -10%;
+}
+
+/* bulk page */
+.box-7{
+    margin-top: 0px;
+}
+.main li{
+    font-size: 1rem;
+   
+}
+.main ul{
+ width: 60%;
+}
+.main h1{
+    font-size: 7rem;
+}
+.main p{
+    font-size: 1.4rem;
+    width: 60%;
+}
+.set-5 p{
+width: 100%;
+}
+.main button{
+    width: 100%;
+}
 
 }
 
@@ -1176,5 +1298,32 @@ footer h1{
     width: 100%;
     font-size: 1rem;
 }
+
+/* flavour page */
+    .flavour-1{
+    margin-top: 5%;
 }
+.flavour-1 h1{
+    font-size: 6rem;
+}
+.flavour-1 p{
+    font-size: 1.3rem;
+    margin-top: 15%;
+    width: 100%;
+}
+.box-6{
+    margin-top: 0%;
+}
+/* bulk page */
+.main label{
+font-size: 1rem;
+}
+ 
+}
+@media screen and (min-width:1301px) and (max-width:1400px){
+    .flavour-1 h1{
+    font-size: 8rem;
+}
+}
+
 

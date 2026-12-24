@@ -37,6 +37,9 @@ nav.navbar{
     font-size: 3rem;
   
 }
+.navbar-brand:visited{
+color: var(--main);
+}
 .top{
     margin-top:10px ;
 }
@@ -84,9 +87,7 @@ nav.navbar{
 
 /* button added */
 .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
+    display: inline-block;
 }
 
 .arrow-box {
@@ -430,6 +431,8 @@ color: var(--btn);
     background-color: var(--main);
 }
 
+
+
 /* section-4 */
 .set-4{
    background-color: var(--main);
@@ -692,5 +695,183 @@ footer li.color-list::after {
 
 .end div span:hover::after {
     width: 100%;
+}
+
+
+
+
+/* flavour */
+.flavour-1{
+    margin-top: 3%;
+    /* background-color: rebeccapurple; */
+}
+.flavour-1 h1{
+    color: var(--main);
+    font-family: var(--head);
+    font-weight: 900;
+    font-size: 9rem;
+}
+.flavour-1 p{
+    color: var(--btn);
+    font-weight: 700;
+    font-family: var(--font-2);
+    font-size: 1.3rem;
+    margin-top: 20%;
+}
+/* section-2 */
+.box-6{
+    border-top:1px solid black ;
+    border-bottom:1px solid black ;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--btn);
+    font-family: var(--font-2);
+}
+.box-6 div:not(:first-child){ 
+    border: 1px solid black;
+}
+.color-2{
+    background-color: var(--btn);
+color: white;
+}
+.box-6 div:not(:first-child):hover{
+    background-color: #e3f572;
+}
+.animate:has(.img-set-3:hover) .arrow-1 {
+    transform: translate(20px, -20px);
+}
+
+.animate:has(.img-set-3:hover) .arrow-2 {
+    transform: translate(0, 0);
+}
+
+/* Button background colour */
+.animate:has(.img-set-3:hover) .btn-2 {
+    background-color: var(--main);
+}
+
+.animate .img-set-3 {
+    transition: box-shadow 0.4s ease;
+}
+
+.animate .icon .badge-1,
+.animate .icon .btn-2 {
+    transition: transform 0.4s ease, background-color 0.4s ease;
+}
+
+/* Image hover */
+.animate:has(.img-set-3:hover) .img-set-3 {
+    box-shadow: 0 12px 30px rgba(92, 31, 71, 0.15);
+}
+
+/* Price badge */
+.animate:has(.img-set-3:hover) .badge-1 {
+    transform: translateY(-5px);
+}
+
+/* Arrow button */
+.animate:has(.img-set-3:hover) .btn-2 {
+    transform: translateY(-5px);
+    background-color: var(--main);
+}
+
+
+/* section bulk order */
+.main img{
+    width: 100%;
+    height: 70vh;
+    object-fit: cover;
+}
+.main ul{
+    list-style-type: none;
+    /* background-color: rebeccapurple; */
+    width: 70%;
+
+}
+
+  .main h1{
+        font-size: 7rem;
+        color: var(--main);
+        font-weight: 900;
+        font-family: var(--head);
+        line-height: 1;
+        width: 80%;
+        margin-top: 10%;
+        margin-left: 5%;
+    }
+
+    .main p{
+   color: var(--btn);
+        font-family: var(--font-2);
+        width: 80%;
+        font-size: 1.4rem;
+        line-height: 1;
+        font-weight: 600;
+        margin-top: 10px;
+        margin-bottom: 4%;
+        margin-left: 5%;
+        margin-top: 5%;
+    }
+.main li{
+    color: var(--btn);
+    font-family: var(--font-2);
+    font-size: 1.3rem;
+    font-weight: 700;
+     border-top: 1px solid rgb(88, 88, 88);
+     border-bottom:1px solid rgb(88, 88, 88) ;
+     padding: 1rem 0px ;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+
+}
+
+/* bulk form */
+.box-7 {
+    border: 1px solid black;
+    position: relative;
+    margin-top: -150px;
+    background-color: var(--white);
+}
+.box-7 label{
+    color: var(--btn);
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+.box-7 input{
+    border: 1px solid black;
+}
+.box-7 select{
+    border: 1px solid black;
+}
+textarea{
+    color: rgb(175, 175, 175);
+    border: 1px solid black;
+}
+textarea span{
+    color: grey;
+}
+.box-7 input:active{
+    border: 1px solid var(--btn);
+}
+.set-5{
+   align-items: center;
+   margin-top:5% ;
+   justify-content: space-between;
+}
+.set-5 p{
+    color: gray;
+    width: 100%;
+    font-size: 0.80rem;
+}
+.form-control:focus {
+    border: 3px solid var(--main);
+    box-shadow: none;
+    outline: none;
+}
+.form-select:focus{
+ border: 3px solid var(--main);
+    box-shadow: none;
+    outline: none;
 }
 
