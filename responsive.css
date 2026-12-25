@@ -308,7 +308,66 @@ footer h1{
 .main button{
     width: 100%;
 }
-    
+    /* about */
+    /* section-1 */
+    .about h1{
+    font-size: 2.8rem;
+    line-height: 1;
+}
+.about p{
+    font-size: 1rem;
+    width: 80%;
+}
+
+    /* section 2 */
+    .why h2{
+    color: var(--main);
+    font-weight: 900;
+    font-size: 2.3rem;
+    font-family: var(--head);
+    text-transform: uppercase;
+    letter-spacing: 1;
+}
+.why p{
+    margin-top: 5%;
+    font-size: 1.4rem;
+    width: 80%;
+}
+.image-7 h6{
+font-size: 1rem;
+}
+.image-7 p{
+font-size: 0.80rem;
+}
+.image-7 img{
+  width: 2.5rem;
+}
+
+/* section 3 */
+    .started{
+    margin-top: 10%;
+}
+    .set-5 h1{
+font-size: 2.4rem;
+    }
+    .set-5 p{
+font-size: 1.2rem;
+    }
+    .box-8{
+    align-items: flex-start;
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem 0px;
+}
+    .Set h1{
+font-size: 5rem;
+    }
+    .Set h4{
+font-size: 1.3rem;
+    }
+    .Set p{
+font-size: 0.90rem;
+    }
 
 }
 @media screen and (min-width:425px) and (max-width:786px) {
@@ -623,7 +682,69 @@ footer h1{
 .main button{
     width: 100%;
 }
+ /* about */
+    /* section-1 */
+    .about h1{
+    font-size: 3.5rem;
+    line-height: 1;
+}
+.about p{
+    font-size: 1rem;
+    width: 80%;
+}
+    /* section 2 */
+    .why h2{
+    color: var(--main);
+    font-weight: 900;
+    font-size: 2.3rem;
+    font-family: var(--head);
+    text-transform: uppercase;
+    letter-spacing: 1;
+}
+.why p{
+    margin-top: 5%;
+    font-size: 1.4rem;
+    width: 80%;
+    
+}
+.image-7 h6{
+font-size: 1rem;
+}
+.image-7 p{
+font-size: 0.80rem;
+}
+.image-7 img{
+  width: 2.5rem;
+}
 
+/* section 3 */
+    .started{
+    margin-top: 10%;
+}
+
+    .set-5 h1{
+font-size: 2.8rem;
+
+    }
+    .set-5 p{
+font-size: 1.6rem;
+    }
+    .box-8{
+    align-items: flex-start;
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem 0px;
+}
+    .Set h1{
+font-size: 5rem;
+    }
+    .Set h4{
+font-size: 1.3rem;
+    }
+    .Set p{
+font-size: 0.90rem;
+width: 80%;
+    }
 
 }
 @media screen and (min-width:450px) and (max-width:786px){
@@ -847,8 +968,6 @@ font-size: 1.2rem;
     margin-top: 5%;
     height: 50vh;
 }
-
-  
 }
 @media screen and (min-width:700px) and (max-width:768px){
  .oats{
@@ -1168,7 +1287,70 @@ width: 100%;
 .main button{
     width: 100%;
 }
+/* about */
+    /* section-1 */
+    .about h1{
+    font-size:6.4rem;
+    line-height: 1;
+}
+.about p{
+    font-size: 1.2rem;
+    width: 60%;
+    margin-top: -4%;
+}
+.image-5 img{
+    height: 70vh;
+}
+    /* section 2 */
+    .why h2{
 
+    font-size: 3rem;
+    letter-spacing: 1;
+}
+.why p{
+    margin-top: 5%;
+    font-size: 1.6rem;
+    width: 60%;
+    
+}
+.image-7 h6{
+font-size: 1rem;
+}
+.image-7 p{
+font-size: 0.80rem;
+}
+.image-7 img{
+  width: 2.5rem;
+}
+
+/* section 3 */
+    .started{
+    margin-top: 10%;
+}
+
+    .set-5 h1{
+font-size: 4.3rem;
+
+    }
+    .set-5 p{
+font-size: 1.2rem;
+    }
+    .box-8{
+    align-items: flex-start;
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem 0px;
+}
+    .Set h1{
+font-size: 5rem;
+    }
+    .Set h4{
+font-size: 1.5rem;
+    }
+    .Set p{
+font-size: 0.90rem;
+width: 60%;
+    }
 }
 
 @media screen and (min-width:991px) and (max-width:1300px){
@@ -1318,12 +1500,135 @@ footer h1{
 .main label{
 font-size: 1rem;
 }
+
+/* about */
+    /* section-1 */
+    .about h1{
+    font-size: 5.8rem;
+    line-height: 1;
+}
+.about p{
+    font-size: 1rem;
+    width: 100%;
+    margin-top: 24%;
+}
+.image-5 img{
+    height: 70vh;
+}
+    /* section 2 */
+    .why h2{
+
+    font-size: 4rem;
+    letter-spacing: 1;
+}
+.why p{
+    margin-top: 5%;
+    font-size: 1.6rem;
+    width: 100%;
+    
+}
+.image-7 h6{
+font-size: 1.1rem;
+}
+.image-7 p{
+font-size: 1rem;
+}
+.image-7 img{
+  width: 2.5rem;
+}
+
+/* section 3 */
+    .started{
+    margin-top: 10%;
+}
+
+    .set-5 h1{
+font-size: 2.1rem;
+
+    }
+    .set-5 p{
+font-size: 1.2rem;
+    }
+    .box-8{
+    align-items: flex-start;
+    flex-direction: row;
+    width: 100%;
+    padding: 2rem 0px;
+}
+    .Set h1{
+font-size: 5rem;
+    }
+    .Set h4{
+font-size: 1.5rem;
+    }
+    .Set p{
+font-size: 0.90rem;
+width: 80%;
+    }
  
 }
 @media screen and (min-width:1301px) and (max-width:1400px){
     .flavour-1 h1{
     font-size: 8rem;
 }
+   .box-8{
+    align-items: flex-start;
+    flex-direction: row;
+    width: 100%;
+    padding: 2rem 0px;
+}
+    .about h1{
+    font-size: 6rem;
+    line-height: 1;
+}
+ .set-5 h1{
+font-size: 2.5rem;
+
+    }
+
+}
+
+@media screen and (min-width: 2000px) {
+   /* flavours */
+.box-6{
+    margin-top: -8%;
+    justify-content: center;
+}
+/* bulk */
+.main img{
+    height: 50vh;
+}
+.box-7{
+    width: 80%;
+}
+.set-5 p{
+    font-size: 0.80rem;
+}
+.main ul{
+    width: 50%;
+}
+.main p{
+    width: 50%;
+}
+.large{
+     max-width: 1700px;
+        margin-inline: auto;
+}
+/* about */
+.why{
+padding: 20rem 30rem;
+}
+.started > .container-fluid {
+        max-width: 1700px;
+        margin-inline: auto;}
+        .set-5 h1{
+            font-size: 3rem;
+        }
+        /* footer */
+        .box-9{
+max-width: 1700px;
+        margin-inline: auto;
+        }
 }
 
 
