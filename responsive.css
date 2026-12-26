@@ -1620,7 +1620,8 @@ padding: 20rem 30rem;
 }
 .started > .container-fluid {
         max-width: 1700px;
-        margin-inline: auto;}
+        margin-inline: auto;
+    }
         .set-5 h1{
             font-size: 3rem;
         }
@@ -1629,6 +1630,215 @@ padding: 20rem 30rem;
 max-width: 1700px;
         margin-inline: auto;
         }
+
+        /* home */
+
+    .oats > .container-fluid {
+        max-width: 1800px;
+        margin-inline: auto;
+    }
+
+    .oats h1 {
+        font-size: 6rem;
+        width: 60%;
+    }
+
+    .oats p {
+        font-size: 1.8rem;
+        width: 55%;
+    }
+
+    .image {
+        width: 80%;
+    }
+
+    .box-3 {
+        width: 18%;
+    }
+
+
+    /* Extra large screens */
+@media screen and (min-width: 2000px) {
+
+    /* Main hero area */
+    .hero {
+        position: relative;
+    }
+
+    .hero > .container {
+        max-width: 1800px;
+        margin-inline: auto;
+    }
+
+    .hero-main {
+        gap: 2rem;
+    }
+
+    /* Strawberry text */
+    .hero h1 {
+        font-size: 12rem;
+        line-height: 11rem;
+        letter-spacing: 0.4rem;
+    }
+
+    /* Main ice cream image */
+    .width {
+        width: 22rem;
+        left: 40%;
+        top: 3rem;
+    }
+
+    /* Floating strawberries */
+    .berry {
+        width: 100px;
+    }
+
+    .berry1 {
+        top: 35%;
+        left: 17%;
+        width: 100px;
+    }
+
+    .berry2 {
+        top: 18%;
+        right: 17%;
+        width: 120px;
+    }
+
+    .berry3 {
+        bottom: 20%;
+        left: 24%;
+        width: 6rem;
+    }
+
+    .berry4 {
+        bottom: 12%;
+        right: 13%;
+        width: 140px;
+    }
+
+    .berry5 {
+        bottom: 22%;
+        left: 10%;
+        width: 140px;
+    }
+
+    .berry7 {
+        top: 22%;
+        left: 28%;
+        width: 6rem;
+    }
+
+    .berry8 {
+        top: 32%;
+        right: 25%;
+        width: 6rem;
+    }
+
+    /* Bottom description */
+    .box-2 {
+        width: 22%;
+        left: 35%;
+        bottom: 25% !important;
+    }
+
+    .box-2 h3 {
+        font-size: 2rem !important;
+    }
 }
+
+    .grid > .container-fluid {
+        width: 90%;
+        max-width: 1800px;
+        margin-inline: auto;
+    }
+
+    .grid h1 {
+        font-size: 6rem;
+    }
+
+    .image-2,
+    .image-3 {
+        height: 65vh;
+    }
+
+    .image-4 {
+        height: 65vh;
+    }
+
+    .grid h2 {
+        font-size: 3rem;
+    }
+
+    .grid p {
+        font-size: 1.6rem;
+    }
+    .img-set{
+        width: 50%;
+    }
+    .img-set-2{
+        width: 80%;
+    }
+
+     .ice-cream > .cream {
+        width: 90%;
+        max-width: 1800px;
+        margin-inline: auto;
+    }
+
+    .ice-cream h1 {
+        font-size: 5rem;
+    }
+
+    .ice-cream h3 {
+        font-size: 3rem;
+    }
+
+    .ice-cream p {
+        font-size: 1.6rem;
+    }
+
+    .para {
+        font-size: 1.5rem;
+    }
+
+    .img-set-3 {
+        max-height: 650px;
+    }
+
+    .icon {
+        top: 8%;
+    }
+
+ 
+
+    .last > .container-fluid {
+        width: 90%;
+        max-width: 1800px;
+        margin-inline: auto;
+    }
+
+    .last h1 {
+        font-size: 5rem;
+        width: 50%;
+    }
+
+    .box-5 {
+        width: 28%;
+        margin-top: -20%;
+        left: 10%;
+    }
+
+    .box-5 p {
+        font-size: 1.5rem;
+        padding-top: 3rem;
+    }
+
+    .box-5 li {
+        font-size: 1.5rem;
+        padding: 1.3rem 0;
+    }
+}
+
 
 
